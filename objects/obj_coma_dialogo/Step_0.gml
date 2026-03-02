@@ -1,0 +1,1 @@
+if (global.vezes >= 5) room_goto(Room4)

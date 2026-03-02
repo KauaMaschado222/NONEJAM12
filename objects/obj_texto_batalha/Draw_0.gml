@@ -1,0 +1,6 @@
+draw_set_font(fnt_determinacao)
+draw_set_alpha(image_alpha)
+draw_text_transformed(x,y, texto, 3, 3, 0)
+//draw_text(x, y, texto)
+draw_set_alpha(1)
+draw_self()
